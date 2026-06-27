@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>TechEvent API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>TechEvent</h1>
+
+<h2>Registrar Evento</h2>
+
+<input type="text" id="nombre" placeholder="Nombre del evento"><br>
+<input type="text" id="tipo" placeholder="Tipo: Conferencia, Hackathon, Taller"><br>
+<input type="text" id="fecha" placeholder="Fecha: 2026-07-15"><br>
+<input type="number" id="capacidad" placeholder="Capacidad"><br>
+
+<select id="ponenteId">
+    <option value="">Seleccione un ponente</option>
+</select><br>
+
+<button onclick="crearEvento()">Registrar Evento</button>
+<pre id="msg-crear"></pre>
+
+<hr>
+
+<h2>Lista de Eventos</h2>
+<button onclick="cargarEventos()">Cargar Eventos</button>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Evento</th>
+            <th>Tipo</th>
+            <th>Fecha</th>
+            <th>Capacidad</th>
+            <th>Ponente</th>
+        </tr>
+    </thead>
+    <tbody id="tabla-eventos">
+    </tbody>
+</table>
+
+<hr>
+
+<h2>Eliminar Evento</h2>
+<input type="number" id="eliminar-id" placeholder="ID del evento">
+<button onclick="eliminarEvento()">Eliminar</button>
+<pre id="msg-eliminar"></pre>
+
+<script src="app.js"></script>
+
+</body>
+</html>
